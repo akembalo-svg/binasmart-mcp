@@ -1,0 +1,10 @@
+{
+  "name": "binasmart",
+  "version": "1.4.2",
+  "description": "BinaSmart (bina.et), Ethiopia's super-app: fixed-price rides in Addis Ababa, jobs, tenders, hotels, hospitals, pharmacies, cinema showtimes, Amharic news and Digital Ethiopia guides.",
+  "mcpServers": {
+    "binasmart": {
+      "httpUrl": "https://bina.et/mcp"
+    }
+  }
+}
