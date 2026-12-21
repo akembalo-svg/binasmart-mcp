@@ -1,5 +1,7 @@
 # BinaSmart MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-akembalo-svg-binasmart-mcp-df3bd53b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-akembalo-svg-binasmart-mcp-df3bd53b)
+
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-et.bina%2Fbinasmart-0b7d6b)](https://registry.modelcontextprotocol.io) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![akembalo-svg/binasmart-mcp MCP server](https://glama.ai/mcp/servers/akembalo-svg/binasmart-mcp/badges/score.svg)](https://glama.ai/mcp/servers/akembalo-svg/binasmart-mcp) [![Verified on Appside](https://mcp.appside.build/mcp-servers/binasmart/badge.svg)](https://mcp.appside.build/mcp-servers/binasmart/)
 
 The public [Model Context Protocol](https://modelcontextprotocol.io) server for **BinaSmart** ([bina.et](https://bina.et)), Ethiopia's all-in-one platform. Any MCP-capable assistant (Claude, ChatGPT, Gemini and others) can use it to:
